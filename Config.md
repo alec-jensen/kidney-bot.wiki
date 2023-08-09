@@ -1,3 +1,5 @@
+The configuration for kidney bot is stored in `config.json` in the root project directory. Manual configuration is not required, you can run the `setup.py` file for easier configuration.
+
 ### `token` (required)
 Type: `string`
 
