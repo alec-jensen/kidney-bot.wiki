@@ -11,9 +11,9 @@ Type: `str`
 Connection string for MongoDB database.
 
 ### `ownerid` (required)
-Type: `int || list[int]`
+Type: `int | list[int]`
 
-The user ID of the bot owner.
+The user ID of the bot owner. Can either be specified as `"ownerid": 000000000000000000`, or `"ownerid": [000000000000000000]`
 
 ### `report_channel` (required)
 Type: `int`
