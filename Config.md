@@ -29,3 +29,16 @@ The channel ID for error reporting.
 Type: `string`
 
 Your Perspective API key. If not provided, AI message filtering features are disabled.
+
+### `prefix` (optional)
+Type: `string`
+
+The prefix to use for prefix commands. (there are no user-facing prefix commands)
+
+### `langfile` (optional)
+
+The path to the language file.
+
+### `heartbeat_url` (optional)
+
+The bot will send POST requests to this URL every 30 seconds. This can be used for heartbeat monitoring services.
