@@ -13,7 +13,7 @@ Connection string for MongoDB database.
 ### `ownerid` (required)
 Type: `int | list[int]`
 
-The user ID of the bot owner. Can either be specified as `"ownerid": 000000000000000000`, or `"ownerid": [000000000000000000]`
+The user ID of the bot owner. Can either be specified as `"ownerid": 000000000000000000` (for one owner), or `"ownerid": [000000000000000000, 000000000000000001]` (for multiple owners)
 
 ### `report_channel` (required)
 Type: `int`
